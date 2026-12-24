@@ -1,4 +1,4 @@
-# Molecular Representation and Tokenization for Transformer-Based de novo Drug Design
+# Transformer-Based Generative Models for Drug Discovery: A Comparative Study of Molecular Representation and Tokenization Strategies
 
 Code, executed notebooks, and evaluation outputs for a controlled comparison of **ten
 molecular representation and tokenization strategies** within a fixed transformer-based
